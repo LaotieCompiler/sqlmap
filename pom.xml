@@ -5,11 +5,11 @@
   <modelVersion>4.0.0</modelVersion>
 
   <groupId>com.laotie</groupId>
-  <artifactId>lineage</artifactId>
+  <artifactId>sqlmap</artifactId>
   <version>1.0-SNAPSHOT</version>
 
-  <name>lineage</name>
-  <url>https://github.com/LaotieCompiler/lineage</url>
+  <name>sqlmap</name>
+  <url>https://github.com/LaotieCompiler/sqlmap</url>
 
   <licenses>
     <license>
@@ -20,9 +20,9 @@
   </licenses>
 
   <scm>
-    <connection>scm:git:git@github.com:LaotieCompiler/lineage.git</connection>
-    <developerConnection>scm:git:ssh://git@github.com/LaotieCompiler/lineage.git</developerConnection>
-    <url>https://github.com/LaotieCompiler/lineage</url>
+    <connection>scm:git:git@github.com:LaotieCompiler/sqlmap.git</connection>
+    <developerConnection>scm:git:ssh://git@github.com:LaotieCompiler/sqlmap.git</developerConnection>
+    <url>https://github.com/LaotieCompiler/sqlmap</url>
   </scm>
 
   <properties>

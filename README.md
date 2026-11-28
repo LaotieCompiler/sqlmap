@@ -1,8 +1,18 @@
-# lineage
+<h1 align="center">sqlmap</h1>
 
-Column-level data lineage for SQL.
+<p align="center">
+  <a href="https://github.com/LaotieCompiler/sqlmap/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/LaotieCompiler/sqlmap/ci.yml?branch=main&style=flat-square&label=CI&logo=githubactions&logoColor=white"></a>
+  <a href="https://github.com/LaotieCompiler/sqlmap/blob/main/LICENSE"><img alt="License: Apache-2.0" src="https://img.shields.io/badge/license-Apache--2.0-blue?style=flat-square&logo=apache&logoColor=white"></a>
+  <img alt="Java 8" src="https://img.shields.io/badge/Java-8-ED8B00?style=flat-square&logo=openjdk&logoColor=white">
+  <img alt="Druid 1.2.23" src="https://img.shields.io/badge/Druid-1.2.23-6A5ACD?style=flat-square">
+  <img alt="SQL dialects" src="https://img.shields.io/badge/dialects-12-4B8BBE?style=flat-square">
+  <a href="https://github.com/LaotieCompiler/sqlmap/commits/main"><img alt="Last commit" src="https://img.shields.io/github/last-commit/LaotieCompiler/sqlmap?style=flat-square&color=blueviolet&label=last%20commit"></a>
+  <a href="https://github.com/LaotieCompiler/sqlmap/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/LaotieCompiler/sqlmap?style=flat-square&color=yellow&label=stars"></a>
+</p>
 
-`lineage` parses SQL with [Alibaba Druid](https://github.com/alibaba/druid), resolves tables
+<p align="center">Column-level data lineage for SQL.</p>
+
+`sqlmap` parses SQL with [Alibaba Druid](https://github.com/alibaba/druid), resolves tables
 and columns against a metadata catalog, and produces table- and column-level lineage for
 scripts, logs, and schema changes. It is a Java 8 library with a command-line runner and a
 generated, self-contained HTML report.

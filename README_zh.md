@@ -1,8 +1,18 @@
-# lineage 数据血缘
+<h1 align="center">sqlmap</h1>
 
-列级别的 SQL 数据血缘分析器。
+<p align="center">
+  <a href="https://github.com/LaotieCompiler/sqlmap/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/LaotieCompiler/sqlmap/ci.yml?branch=main&style=flat-square&label=CI&logo=githubactions&logoColor=white"></a>
+  <a href="https://github.com/LaotieCompiler/sqlmap/blob/main/LICENSE"><img alt="许可证：Apache-2.0" src="https://img.shields.io/badge/license-Apache--2.0-blue?style=flat-square&logo=apache&logoColor=white"></a>
+  <img alt="Java 8" src="https://img.shields.io/badge/Java-8-ED8B00?style=flat-square&logo=openjdk&logoColor=white">
+  <img alt="Druid 1.2.23" src="https://img.shields.io/badge/Druid-1.2.23-6A5ACD?style=flat-square">
+  <img alt="SQL 方言" src="https://img.shields.io/badge/dialects-12-4B8BBE?style=flat-square">
+  <a href="https://github.com/LaotieCompiler/sqlmap/commits/main"><img alt="最近提交" src="https://img.shields.io/github/last-commit/LaotieCompiler/sqlmap?style=flat-square&color=blueviolet&label=last%20commit"></a>
+  <a href="https://github.com/LaotieCompiler/sqlmap/stargazers"><img alt="Star 数" src="https://img.shields.io/github/stars/LaotieCompiler/sqlmap?style=flat-square&color=yellow&label=stars"></a>
+</p>
 
-`lineage` 使用 [Alibaba Druid](https://github.com/alibaba/druid) 解析 SQL，基于元数据目录
+<p align="center">列级别的 SQL 数据血缘分析器。</p>
+
+`sqlmap` 使用 [Alibaba Druid](https://github.com/alibaba/druid) 解析 SQL，基于元数据目录
 解析表和字段，为脚本、日志和 DDL 变更生成表级与字段级血缘。项目是一个面向 Java 8 的
 库，内置命令行扫描器，并生成自包含的 HTML 报告。
 
